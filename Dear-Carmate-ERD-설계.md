@@ -3,7 +3,7 @@
 - 본 문서는 Dear Carmate 프로젝트의 데이터베이스 구조를 Mermaid ERD 형식으로 정의한 것입니다.  
 - 아래 다이어그램은 주요 테이블 간의 관계, 각 테이블의 컬럼, 키(PK, FK), 제약조건 등을 포함합니다.
 
-## 🧭 ERD 다이어그램
+## ERD 다이어그램
 
 ```mermaid
 erDiagram
