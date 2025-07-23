@@ -7,137 +7,150 @@
 
 ```mermaid
 erDiagram
+	direction TB
+	users {
+		int id PK ""  
+		int company_id FK ""  
+		string name UK ""  
+		string email UK ""  
+		string phone_number  ""  
+		string password  ""  
+		string image_url  ""  
+		timestamp created_at  ""  
+		timestamp updated_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+		boolean is_admin  ""  
+		string company_code UK ""  
+		string employee_number UK ""  
+	}
 
-  users ||--o{ contracts : "담당자"
-  customers ||--o{ contracts : "고객"
-  cars ||--o{ contracts : "계약차량"
-  contracts ||--o{ contract_documents : "계약서"
-  users ||--o{ refresh_tokens : "토큰보유"
-  companies ||--o{ users : "직원소속"
-  companies ||--o{ cars : "차량보유"
-  companies ||--o{ customers : "고객소속"
-  files ||--o{ cars : "대량업로드"
-  files ||--o{ customers : "대량업로드"
-  contract_documents ||--o{ images : "스캔이미지"
-  contracts ||--|| meetings : "상담일정"
+	contracts {
+		int id PK ""  
+		int user_id FK ""  
+		int customer_id FK ""  
+		int car_id FK ""  
+		string status  ""  
+		timestamp created_at  ""  
+		timestamp updated_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  users {
-    int id PK ""
-    int company_id FK ""
-    string name ""
-    string email UNIQUE ""
-    string phone_number ""
-    string password ""
-    string image_url ""
-    timestamp created_at ""
-    timestamp updated_at ""
-    boolean is_deleted ""
-    timestamp deleted_at ""
-    boolean is_admin ""
-    string employee_number ""
-    string company_code ""
-  }
+	customers {
+		int id PK ""  
+		string name  ""  
+		string gender  ""  
+		string phone_number UK ""  
+		int age_group  ""  
+		string region  ""  
+		string email UK ""  
+		string memo  ""  
+		int company_id FK ""  
+		timestamp created_at  ""  
+		timestamp updated_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  customers {
-    int id PK ""
-    string name ""
-    string gender ""
-    string phone_number ""
-    int age_group ""
-    string region ""
-    string email ""
-    string memo ""
-    int company_id FK ""
-    timestamp created_at ""
-    timestamp updated_at ""
-  }
+	cars {
+		int id PK ""  
+		int company_id FK ""  
+		int upload_file_id FK ""  
+		string car_number UK ""  
+		string manufacturer  ""  
+		string model  ""  
+		int manufacturing_year  ""  
+		int mileage  ""  
+		bigint price  ""  
+		int accident_count  ""  
+		string explanation  ""  
+		string accident_details  ""  
+		string status  ""  
+		string image_url  ""  
+		timestamp created_at  ""  
+		timestamp updated_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  contracts {
-    int id PK ""
-    int user_id FK ""
-    int customer_id FK ""
-    int car_id FK ""
-    string status ""
-    timestamp created_at ""
-    timestamp updated_at ""
-    boolean is_deleted ""
-  }
+	contract_documents {
+		int id PK ""  
+		int contract_id FK ""  
+		string name  ""  
+		string image_url  ""  
+		timestamp created_at  ""  
+		timestamp updated_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  contract_documents {
-    int id PK ""
-    int contract_id FK ""
-    string name ""
-    string file_url ""
-    timestamp created_at ""
-    timestamp updated_at ""
-    timestamp deleted_at ""
-    boolean is_deleted ""
-  }
+	refresh_tokens {
+		int id PK ""  
+		int user_id FK ""  
+		string token  ""  
+		timestamp created_at  ""  
+		timestamp expired_at  ""  
+	}
 
-  cars {
-    int id PK ""
-    string car_number ""
-    string manufacturer ""
-    string model ""
-    int manufacturing_year ""
-    int mileage ""
-    bigint price ""
-    int accident_count ""
-    string explanation ""
-    string accident_details ""
-    string status ""
-    string image_url ""
-    int company_id FK ""
-    int upload_file_id FK ""
-    timestamp created_at ""
-    timestamp updated_at ""
-    boolean is_deleted ""
-  }
+	companies {
+		int id PK ""  
+		string company_code UK ""  
+		string name  ""  
+		timestamp created_at  ""  
+		timestamp updated_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  companies {
-    int id PK ""
-    string company_code ""
-    string name ""
-    timestamp created_at ""
-    timestamp updated_at ""
-  }
+	files {
+		int id PK ""  
+		string url  ""  
+		string ext  ""  
+		string reference_id  ""  
+		string reference_type  ""  
+		string file_name  ""  
+		timestamp created_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  refresh_tokens {
-    int id PK ""
-    int user_id FK ""
-    string token ""
-    timestamp created_at ""
-    timestamp expired_at ""
-  }
+	images {
+		int id PK ""  
+		int contract_id FK ""  
+		string url  ""  
+		string ext  ""  
+		string reference_id  ""  
+		string reference_type  ""  
+		string image_name  ""  
+		timestamp created_at  ""  
+		timestamp deleted_at  ""  
+		boolean is_deleted  ""  
+	}
 
-  files {
-    int id PK ""
-    string url ""
-    string ext ""
-    string reference_id ""
-    string reference_type ""
-    string file_name ""
-    timestamp created_at ""
-  }
+	meetings {
+		int id PK ""  
+		timestamp date  ""  
+		timestamp alarm_today  ""  
+		timestamp alarm_previous_day  ""
+		timestamp created_at  ""
+		timestamp updated_at  ""
+		timestamp deleted_at  ""   
+	}
 
-  images {
-    int id PK ""
-    string url ""
-    string ext ""
-    string reference_id ""
-    string reference_type ""
-    string file_name ""
-    timestamp created_at ""
-    int contract_id ""
-  }
+	users||--o{contracts:"담당자"
+	customers||--o{contracts:"고객"
+	cars||--o{contracts:"계약차량"
+	contracts||--o{contract_documents:"계약서"
+	users||--o{refresh_tokens:"토큰보유"
+	companies||--o{users:"직원소속"
+	companies||--o{cars:"차량보유"
+	companies||--o{customers:"고객소속"
+	files||--o{cars:"대량업로드"
+	files||--o{customers:"대량업로드"
+	contract_documents||--o{images:"스캔이미지"
+	contracts||--||meetings:"상담일정"
 
-  meetings {
-    int id PK ""
-    int contract_id FK ""
-    timestamp date ""
-    timestamp alarm_today ""
-    timestamp alarm_previous_day ""
-  }
 ```
 
 ---
