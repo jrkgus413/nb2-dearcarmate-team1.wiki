@@ -150,6 +150,7 @@ erDiagram
 	files||--o{customers:"대량업로드"
 	contract_documents||--o{images:"스캔이미지"
 	contracts||--||meetings:"상담일정"
+        cars||--o{images:"차량사진"
 
 ```
 
