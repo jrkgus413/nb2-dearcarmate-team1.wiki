@@ -9,4 +9,4 @@
 
 3. [File 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-File)
 
-4. [Car 모델]()
+4. [Car 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Car)
