@@ -92,6 +92,11 @@
 - [ ] 코드 작성 및 테스트
 - [ ] 코드 리뷰 및 머지
 ```
+작성 전후 Label 을 꼭 지정합니다.
+
+<img width="329" height="84" alt="스크린샷 2025-07-29 164855" src="https://github.com/user-attachments/assets/2701bd09-43d0-400b-bfd8-928ba240d3a5" />
+
+<img width="317" height="83" alt="스크린샷 2025-07-29 164925" src="https://github.com/user-attachments/assets/6e3164cf-919b-48f2-b929-6b475738e5a7" />
 
 ## 3. 작성 시 유의사항
 
