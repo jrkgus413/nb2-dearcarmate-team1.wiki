@@ -4,7 +4,7 @@
 - 아래 다이어그램은 주요 테이블 간의 관계, 각 테이블의 컬럼, 키(PK, FK), 제약조건 등을 포함합니다.
 
 ## ERD 다이어그램
-
+[dear_carmate ERD Cloud](https://www.erdcloud.com/d/HnkJtmgSmAPDPdz8n)
 ```mermaid
 erDiagram
 	direction TB
