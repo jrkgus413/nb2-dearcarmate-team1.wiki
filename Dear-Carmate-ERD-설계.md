@@ -5,154 +5,144 @@
 
 ## ERD 다이어그램
 [dear_carmate ERD Cloud](https://www.erdcloud.com/d/HnkJtmgSmAPDPdz8n)
+[prisma editor ERD](https://prisma-editor.vercel.app/schema/16593?token=cmdpc5vkl01m5geqnbps87v74)
 ```mermaid
 erDiagram
-	direction TB
-	users {
-		int id PK ""  
-		int company_id FK ""  
-		string name UK ""  
-		string email UK ""  
-		string phone_number  ""  
-		string password  ""  
-		string image_url  ""  
-		timestamp created_at  ""  
-		timestamp updated_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-		boolean is_admin  ""  
-		string company_code UK ""  
-		string employee_number UK ""  
-	}
+    companies {
+        BigInt company_id PK
+        String company_name
+        String company_code
+        DateTime created_at
+        DateTime updated_at
+        DateTime deleted_at
+        Boolean is_deleted
+    }
+	
+	companies ||--o{ customers : "회사고객"
+    companies ||--o{ users:"직원소속"
+	companies ||--o{ cars:"차량보유"
+    companies ||--o{ contracts : "회사계약"
 
-	contracts {
-		int id PK ""  
-		int user_id FK ""  
-		int customer_id FK ""  
-		int car_id FK ""  
-		string status  ""  
-		timestamp created_at  ""  
-		timestamp updated_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
+    users {
+        BigInt id PK
+        String name
+        String email UK
+        String phoneNumber
+        String password
+        String image_url
+        DateTime createdAt
+        DateTime updatedAt
+        DateTime deletedAt
+        Boolean isDeleted
+        Boolean isAdmin
+        BigInt companyId FK
+        String companyCode
+        String employeeNumber UK
+    }
+	
+	users |o--|| user_images: "프로필 이미지"
+	users |o--|{ contracts : "계약 건수"
 
-	customers {
-		int id PK ""  
-		string name  ""  
-		string gender  ""  
-		string phone_number UK ""  
-		int age_group  ""  
-		string region  ""  
-		string email UK ""  
-		string memo  ""  
-		int company_id FK ""  
-		timestamp created_at  ""  
-		timestamp updated_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
+    customers {
+        BigInt id PK
+        String name
+        String gender
+        String phoneNumber UK
+        String email UK
+        String ageGroup
+        String region
+        String memo
+        DateTime createdAt
+        DateTime updatedAt
+        DateTime deletedAt
+        Boolean isDeleted
+        BigInt companyId FK
+    }
+	
+	customers |o--|{ contracts : "계약 고객"
 
-	cars {
-		int id PK ""  
-		int company_id FK ""  
-		bigint upload_file_id FK ""  
-		string car_number UK ""  
-		string manufacturer  ""  
-		string model  ""  
-		int manufacturing_year  ""  
-		bigint mileage  ""  
-		bigint price  ""  
-		int accident_count  ""  
-		string explanation  ""  
-		string accident_details  ""  
-		string status  ""  
-		string image_url  ""  
-		timestamp created_at  ""  
-		timestamp updated_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
+    cars {
+        BigInt id PK
+        String car_number UK
+        String manufacturer
+        String model
+        String type
+        Int manufacturing_year
+        BigInt mileage
+        BigInt price
+        BigInt totalPrice
+        Int accident_count
+        String explanation
+        String accident_details
+        String status
+        String image_url
+        DateTime createdAt
+        DateTime updatedAt
+        DateTime deletedAt
+        Boolean isDeleted
+        BigInt companyId FK
+    }
+	
+	cars |o--|{ contracts : "자동차 계약"
+	cars |o--|{ car_images : "자동차 이미지"
 
-	contract_documents {
-		int id PK ""  
-		int contract_id FK ""  
-		string name  ""  
-		string image_url  ""  
-		timestamp created_at  ""  
-		timestamp updated_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
+    files {
+        BigInt id PK
+        String url UK
+        String name
+        String ext
+        BigInt size
+        DateTime createdAt
+        DateTime deletedAt
+        Boolean isDeleted
+    }
+	
+	files |o--|| user_images : "사용자 프로필"
+	files |o--|{ car_images : "자동차 이미지"
+	files |o--|{ contract_documents : "계약 문서"
 
-	refresh_tokens {
-		int id PK ""  
-		int user_id FK ""  
-		string token  ""  
-		timestamp created_at  ""  
-		timestamp expired_at  ""  
-	}
+    contracts {
+        BigInt id PK
+        String contractName
+        String status
+        DateTime resolutionDate
+        DateTime createdAt
+        DateTime updatedAt
+        DateTime deletedAt
+        Boolean isDeleted
+        BigInt carId FK
+        BigInt customerId FK
+        BigInt userId FK
+        BigInt companyId FK
+    }
+	
+	contracts |o--|{ contract_documents : "계약 문서"
+	contracts |o--|{ meetings: "계약 일정"
 
-	companies {
-		int id PK ""  
-		string company_code UK ""  
-		string name  ""  
-		timestamp created_at  ""  
-		timestamp updated_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
+    car_images {
+        BigInt id PK
+        BigInt fileId FK
+        BigInt carId FK
+    }
+	
 
-	files {
-		int id PK ""  
-		string url  ""  
-		string ext  ""  
-		string reference_id  ""  
-		string reference_type  ""  
-		string name  ""  
-		timestamp created_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
+    contract_documents {
+        BigInt id PK
+        BigInt contractId FK
+        BigInt fileId FK
+        String fileName
+    }
 
-	images {
-		int id PK ""  
-		int contract_id FK ""  
-		string url  ""  
-		string ext  ""  
-		string reference_id  ""  
-		string reference_type  ""  
-		string name  ""  
-		timestamp created_at  ""  
-		timestamp deleted_at  ""  
-		boolean is_deleted  ""  
-	}
-
-	meetings {
-		int id PK ""  
-		timestamp date  ""  
-		timestamp alarm_today  ""  
-		timestamp alarm_previous_day  ""
-		timestamp created_at  ""
-		timestamp updated_at  ""
-		timestamp deleted_at  ""   
-	}
-
-	users||--o{contracts:"담당자"
-	customers||--o{contracts:"고객"
-	cars||--o{contracts:"계약차량"
-	contracts||--o{contract_documents:"계약서"
-	users||--o{refresh_tokens:"토큰보유"
-	companies||--o{users:"직원소속"
-	companies||--o{cars:"차량보유"
-	companies||--o{customers:"고객소속"
-	files||--o{cars:"대량업로드"
-	files||--o{customers:"대량업로드"
-	contract_documents||--o{images:"스캔이미지"
-	contracts||--||meetings:"상담일정"
-        cars||--o{images:"차량사진"
-        users||--||images:"프로필사진"
-
+    user_images {
+        BigInt id PK
+        BigInt fileId FK, UK
+        BigInt userId FK, UK
+    }
+	
+    meetings {
+        BigInt id PK
+        BigInt contractId FK
+    }
 ```
 
 ---
@@ -166,3 +156,5 @@ erDiagram
 > 최초 작성일: 2025년 7월 24일  
 > 최종 수정일: 2025년 7월 25일  
 > - 2025 7월 25일 : File, Image '*_name' -> 'name' 으로 수정 | 박규남
+> - 2025 7월 29일 : ERD Cloud 링크 내용 추가
+> - 2025 8월 1일  : 수정된 ERD 코드로 변경 및 prisma editor 페이지 링크 업로드
