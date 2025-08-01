@@ -36,4 +36,4 @@ region      String   @db.Char(7)
 ---
 ## 25년 8월 1일
 - API 리턴할 때, 공백이 함께 리턴되고 고객 등록의 요구사항에 맞지 않는 제약조건이 있어서 수정해야 한다.
-- psql로 작업할 때, 대문자가 문제가 되서 `@map`을 통해서 문제를 해결해야 한다. 관련 이슈: #93
+- psql로 작업할 때, 대문자가 문제가 되서 `@map`을 통해서 문제를 해결해야 한다. 관련 이슈: [#93](https://github.com/jrkgus413/nb2-dearcarmate-team1/issues/93)
