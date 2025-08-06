@@ -1,1 +1,93 @@
-User 회원가입 기능
+# User API 문서
+- 개요
+/users 엔드포인트를 통해 기업 소속 직원 회원가입을 처리합니다.
+회사 인증 코드를 통해 소속 기업을 확인하며, 이메일·사원번호 중복 검증, 비밀번호 해싱 등 보안 처리도 포함되어 있습니다.
+
+## 1. 유저 모델 (User)
+
+```prisma
+model User {
+  id                   BigInt          @id @default(autoincrement())
+  name                 String          @db.VarChar(50)
+  email                String          @unique @db.VarChar(50)
+  phoneNumber          String          @db.VarChar(13)
+  password             String          @db.VarChar(150)
+  image_url            String?
+  company              String
+
+  createdAt            DateTime        @default(now()) @db.Timestamp()
+  updatedAt            DateTime        @updatedAt @db.Timestamp()
+  deletedAt            DateTime?       @db.Timestamp()
+
+  isDeleted            Boolean         @default(false)
+  isAdmin              Boolean         @default(false)
+
+  companyId           BigInt
+
+  companyCode         String           @db.VarChar(50)
+  employeeNumber      String           @unique @db.VarChar(50)
+
+  affiliatedCompany   Company          @relation(fields: [companyId], references: [id])
+  userImage           UserImage?
+  contracts           Contract[]
+}
+```
+
+## 2. API Endpoints
+### POST [회원가입]
+- URL: http://localhost:3001/users
+- 설명: 유저 회원가입처리
+- 요청 예시:
+```json
+{
+  "name": "홍길동",
+  "email": "hong@example.com",
+  "employeeNumber": "EMP001",
+  "phoneNumber": "010-1234-5678",
+  "password": "password1234",
+  "passwordConfirmation": "password1234",
+  "companyName": "햇살카",
+  "companyCode": "sunshine"
+}
+```
+
+- 응답예시:
+```json
+{
+  "id": 1,
+  "name": "홍길동",
+  "email": "hong@example.com",
+  "employeeNumber": "EMP001",
+  "phoneNumber": "010-1234-5678",
+  "imageUrl": null,
+  "isAdmin": false,
+  "company": {
+    "companyCode": "sunshine"
+  }
+}
+```
+
+## 3. 실패 응답 예시
+```json
+400 Bad Request
+{
+	"message": "비밀번호와 비밀번호 확인이 일치하지 않습니다"
+}
+```
+
+```json
+409 Conflict
+{
+	"message": "이미 존재하는 이메일입니다"
+}
+```
+## 4. 처리 로직 요약
+
+- password는 bcrypt로 해싱하여 저장
+- companyCode를 통해 회사 조회 후 companyId 저장
+- 이메일, 사원번호는 고유 제약 조건으로 중복 방지
+- soft delete 구조를 고려해 isDeleted, deletedAt 필드 포함
+
+## 5. 테스트 방법
+- Postman 또는 프론트에서 요청 테스트
+- DB에 회원 정보가 정상 저장되고, 회사와 관계가 연결되는지 확인
