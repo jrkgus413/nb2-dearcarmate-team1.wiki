@@ -19,7 +19,7 @@
 
 5. [User 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-User)
 
-6. [contracts 모델]()
+6. [Contracts 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Contracts)
 
 ## 핸들러
 1. [글로벌 에러 핸들러](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%9F%AC)
