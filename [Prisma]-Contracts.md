@@ -32,10 +32,10 @@ model Contract {
 ```
 
 ## 2. API Endpoints
-[GET] 계약 목록 조회
-URL: http://localhost:3000/contracts
-설명: 로그인한 사용자의 회사에 소속된 모든 계약 목록을 계약 상태별로 조회
-응답 예시:
+- [GET] 계약 목록 조회
+- URL: http://localhost:3000/contracts
+- 설명: 로그인한 사용자의 회사에 소속된 모든 계약 목록을 계약 상태별로 조회
+- 응답 예시:
 ```
 {
   "carInspection": {
