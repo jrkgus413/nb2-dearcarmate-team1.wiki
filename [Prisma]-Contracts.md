@@ -1,4 +1,4 @@
-# Car API 문서
+# Contracts API 문서
 ## 1. Contracts 모델
 ```prisma
 model Contract {
