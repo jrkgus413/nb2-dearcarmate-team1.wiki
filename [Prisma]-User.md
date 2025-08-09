@@ -94,7 +94,6 @@ model User {
 	"imageUrl": "string"
 }
 ```
-
 - 응답예시:
 ```json
 {
@@ -108,6 +107,24 @@ model User {
 	"company": {
 		"companyCode": "string"
 	}
+}
+```
+### DELETE [회원 탈퇴]
+- URL: http://localhost:3001/users/me
+- 설명: 로그인한 사용자의 탈퇴 기능.
+- 응답예시:
+```json
+{
+  "message": "유저 삭제 성공"
+}
+```
+### DELETE [회원 삭제]
+- URL: http://localhost:3001/users/{userId}
+- 설명: 관리자에 의한 사용자 삭제.
+- 응답예시:
+```json
+{
+  "message": "유저 삭제 성공"
 }
 ```
 ## 3. 실패 응답 예시
