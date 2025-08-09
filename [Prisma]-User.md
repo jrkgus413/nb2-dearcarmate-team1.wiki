@@ -14,19 +14,14 @@ model User {
   password             String          @db.VarChar(150)
   image_url            String?
   company              String
-
   createdAt            DateTime        @default(now()) @db.Timestamp()
   updatedAt            DateTime        @updatedAt @db.Timestamp()
   deletedAt            DateTime?       @db.Timestamp()
-
   isDeleted            Boolean         @default(false)
   isAdmin              Boolean         @default(false)
-
   companyId           BigInt
-
   companyCode         String           @db.VarChar(50)
   employeeNumber      String           @unique @db.VarChar(50)
-
   affiliatedCompany   Company          @relation(fields: [companyId], references: [id])
   userImage           UserImage?
   contracts           Contract[]
@@ -36,7 +31,7 @@ model User {
 ## 2. API Endpoints
 ### POST [회원가입]
 - URL: http://localhost:3001/users
-- 설명: 유저 회원가입처리
+- 설명: 유저 회원가입 처리
 - 요청 예시:
 ```json
 {
@@ -66,7 +61,55 @@ model User {
   }
 }
 ```
+### GET [내 정보 조회]
+- URL: http://localhost:3001/users/me
+- 설명: 로그인한 사용자의 정보를 조회하여 출력
 
+- 응답예시:
+```json
+{
+  "id": 1,
+  "name": "string",
+	"email": "string",
+	"employeeNumber": "string",
+	"phoneNumber": "string",
+	"imageUrl": "string",
+	"isAdmin": true,
+	"company": {
+		"companyCode": "string"
+	}
+}
+```
+### PATCH [내 정보 수정]
+- URL: http://localhost:3001/users/me
+- 설명: 로그인한 사용자의 정보 수정. 정보 수정 시 현재 비밀번호를 입력하여 2차 검증 진행.
+- 요청 예시:
+```json
+{
+	"employeeNumber": "string",
+	"phoneNumber": "string",
+	"currentPassword": "string",
+	"password": "string",
+	"passwordConfirmation": "string",
+	"imageUrl": "string"
+}
+```
+
+- 응답예시:
+```json
+{
+  "id": 1,
+  "name": "string",
+	"email": "string",
+	"employeeNumber": "string",
+	"phoneNumber": "string",
+	"imageUrl": "string",
+	"isAdmin": true,
+	"company": {
+		"companyCode": "string"
+	}
+}
+```
 ## 3. 실패 응답 예시
 ```json
 400 Bad Request
@@ -87,6 +130,7 @@ model User {
 - companyCode를 통해 회사 조회 후 companyId 저장
 - 이메일, 사원번호는 고유 제약 조건으로 중복 방지
 - soft delete 구조를 고려해 isDeleted, deletedAt 필드 포함
+- 사용자 정보 수정 시 비밀번호 2차 검증 필요
 
 ## 5. 테스트 방법
 - Postman 또는 프론트에서 요청 테스트
