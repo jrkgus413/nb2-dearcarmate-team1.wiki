@@ -6,8 +6,6 @@
 1. [개발 규칙](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 2. [Issue 작성 가이드](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-
-
 ## Prisma
 1. [스키마 협업 가이드](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-%EC%8A%A4%ED%82%A4%EB%A7%88-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
@@ -20,6 +18,8 @@
 5. [User 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-User)
 
 6. [Contracts 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Contracts)
+
+7. [Company 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Company)
 
 ## 핸들러
 1. [글로벌 에러 핸들러](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%9F%AC)
