@@ -40,7 +40,7 @@ model Company {
 	"userCount": 3
 }
 ```
-### GET[회사목록조회]
+### GET [회사목록조회]
 - URL: http://localhost:3001/companies
 - 설명: 회사 목록 조회
 - 응답예시:
@@ -55,12 +55,11 @@ model Company {
 			"companyName": "string",
 			"companyCode": "string",
 			"userCount": 3
-		},
-		...
+		}
 	]
 }
 ```
-### GET[회사별 유저 목록]
+### GET [회사별 유저 목록]
 - URL: http://localhost:3001/companies
 - 설명: 회사별 소속된 유저의 목록 조회
 - 응답예시:
@@ -79,12 +78,11 @@ model Company {
 			"company": {
 				"companyName": "string"
 			}
-		},
-		...
+		}
 	]
 }
 ```
-### PATCH[회사수정]
+### PATCH [회사수정]
 - URL: http://localhost:3001/companies/{companyId}
 - 설명: 회사 정보 수정
 - 요청예시:
@@ -104,7 +102,7 @@ model Company {
 }
 ```
 
-### DELETE[회사삭제]
+### DELETE [회사삭제]
 - URL: http://localhost:3001/companies/{companyId}
 - 설명: 회사 정보 삭제
 - 응답예시:
