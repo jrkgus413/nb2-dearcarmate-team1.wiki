@@ -1,9 +1,11 @@
 ## 관리
 1. [Dear Carmate ERD 설계](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/Dear-Carmate-ERD-%EC%84%A4%EA%B3%84)
+
 2. [기술 스택 및 협업 도구](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%ED%98%91%EC%97%85-%EB%8F%84%EA%B5%AC)
 
 ## 협업규칙
 1. [개발 규칙](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
+
 2. [Issue 작성 가이드](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## Prisma
@@ -23,3 +25,5 @@
 
 ## 핸들러
 1. [글로벌 에러 핸들러](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%9F%AC)
+
+2. [핸들러] BigInt 응답 직렬화(https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-BigInt-%EC%9D%91%EB%8B%B5-%EC%A7%81%EB%A0%AC%ED%99%94)
