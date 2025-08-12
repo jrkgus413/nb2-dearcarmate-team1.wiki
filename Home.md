@@ -35,7 +35,7 @@
 
 12. [User-Image 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-UserImage)
 
-13. [Car-Image 모델]()
+13. [Car-Image 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-CarImage)
 
 
 ## 핸들러
