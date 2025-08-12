@@ -29,7 +29,7 @@
 
 9. [Refresh_token 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-RefreshToken)
 
-10. [Meeting 모델]()
+10. [Meeting 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Meeting)
 
 11. [Alam 모델]()
 
