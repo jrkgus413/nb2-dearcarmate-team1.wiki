@@ -25,7 +25,7 @@
 
 7. [Company 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Company)
 
-8. [Contract-Document 모델]()
+8. [Contract-Document 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-ContractDocument)
 
 9. [Refresh_token 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-RefreshToken)
 
