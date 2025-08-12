@@ -3,6 +3,8 @@
 
 2. [기술 스택 및 협업 도구](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%ED%98%91%EC%97%85-%EB%8F%84%EA%B5%AC)
 
+3. [dotenv](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%EA%B4%80%EB%A6%AC%5D-%EB%8B%B7%EC%97%94%EB%B8%8C)
+
 ## 협업규칙
 1. [개발 규칙](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 
