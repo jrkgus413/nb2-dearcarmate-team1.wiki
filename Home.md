@@ -31,7 +31,7 @@
 
 10. [Meeting 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Meeting)
 
-11. [Alam 모델]()
+11. [Alam 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Alam)
 
 12. [User-image 모델]()
 
