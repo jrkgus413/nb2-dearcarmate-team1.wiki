@@ -17,8 +17,8 @@ model Customer {
 }
 ```
 # 2. API Endpoints
-기본 endpoint: `http://localhost:3000/customers`
-## 1) `POST /` - 고객 등록
+기본 endpoint: `http://localhost:3000`
+## 1) `POST /customers` - 고객 등록
 
 ### Request header
 - `Authorization: Bearer token`
@@ -83,7 +83,7 @@ Content-Type: application/json; charset=UTF-8
 }
 ```
 
-## 2) `GET /` - 고객 목록 조회
+## 2) `GET /customers` - 고객 목록 조회
 
 ### Request header
 - Authorization: Bearer `token`
