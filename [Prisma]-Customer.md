@@ -141,6 +141,7 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 ```
 
 400 Bad Request
+
 ```json
 {
 	"message": "잘못된 요청입니다"
@@ -148,6 +149,7 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 ​```
 
 401 Unauthorized
+
 ```json
 {
 	"message": "로그인이 필요합니다"
