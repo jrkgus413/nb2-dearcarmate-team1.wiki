@@ -41,4 +41,6 @@
 ## 핸들러
 1. [글로벌 에러 핸들러](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%9F%AC)
 
-2. [BigInt 응답 직렬화](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-BigInt-%EC%9D%91%EB%8B%B5-%EC%A7%81%EB%A0%AC%ED%99%94)
+## 미들웨어
+
+1. [BigInt 응답 직렬화](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-BigInt-%EC%9D%91%EB%8B%B5-%EC%A7%81%EB%A0%AC%ED%99%94)
