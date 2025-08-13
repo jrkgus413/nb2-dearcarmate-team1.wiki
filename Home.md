@@ -27,7 +27,7 @@
 
 8. [Contract-Document 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-ContractDocument)
 
-9. [Refresh_Token 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-RefreshToken)
+9. [RefreshToken 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-RefreshToken)
 
 10. [Meeting 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Meeting)
 
