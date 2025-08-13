@@ -15,27 +15,56 @@ model Customer {
   companies   Company  @relation(fields: [companyId], references: [id])
 }
 ```
-# 문제 해결
-## 25년 7월 30일
-- enum을 추가해서 DB에 잘못된 값이 들어오는 것을 막으려고 하였습니다. 
-```prisma
-gender      Gender
-ageGroup    Age
-region      Region
+# 2. API Endpoints
+## `POST /customers` - 고객 등록
+- 예제 endpoint: http://localhost:3001/customers
+### Request header
+`Authorization: Bearer token`
+
+### Request body
+```json
+{
+	"name": "string",
+	"gender": "male | female",
+	"phoneNumber": "string",
+	"ageGroup": "10대 | 20대 | 30대 | 40대 | 50대 | 60대 | 70대 | 80대",
+	"region": "서울 | 경기 | 인천 | 강원 | 충북 | 충남 | 세종 | 대전 | 전북 | 전남 | 광주 | 경북 | 경남 | 대구 | 울산 | 부산 | 제주",
+	"email": "string",
+	"memo": "string"
+}
 ```
 
----
-## 25년 7월 31일
-- enum에 숫자를 추가할 수 없고 정상적인 실행을 위해서는 중간 매핑 계층을 만들어야 했습니다.
-  - 하지만, 복잡도가 증가하여서 이 부분을 다시 문자열로 바꾸고 용량도 넉넉하게 주었습니다.
-```
-gender      String   @db.Char(6)
-ageGroup    String   @db.Char(7)
-region      String   @db.Char(7)
+### **Responses**
+201 Created
+```json
+{
+	"id": 123,
+	"name": "string",
+	"gender": "male | female",
+	"phoneNumber": "string",
+	"ageGroup": "10대 | 20대 | 30대 | 40대 | 50대 | 60대 | 70대 | 80대",
+	"region": "서울 | 경기 | 인천 | 강원 | 충북 | 충남 | 세종 | 대전 | 전북 | 전남 | 광주 | 경북 | 경남 | 대구 | 울산 | 부산 | 제주",
+	"email": "string",
+	"memo": "string",
+	"contractCount": 0
+}
 ```
 
----
-## 25년 8월 1일
-- API 리턴할 때, 공백이 함께 리턴되고 고객 등록의 요구사항에 맞지 않는 제약조건이 있어서 수정해야 합니다.
-- psql로 작업할 때, 대문자가 문제가 되서 `@map`을 통해서 문제를 해결해야 합니다.
-- 관련 이슈: [#93](https://github.com/jrkgus413/nb2-dearcarmate-team1/issues/93)
+400 Bad Request
+```json
+{
+	"message": "잘못된 요청입니다"
+}
+```
+
+401 Unauthorized
+```json
+{
+	"message": "로그인이 필요합니다"
+}
+```
+
+## `GET /customers` - 고객 목록 조회
+## `PATCH /customers/{customerId}` - 고객 수정
+## `DELETE /customers/{customerId}` - 고객 삭제
+## `GET /customers/{customerId}` - 고객 상세 정보 조회
