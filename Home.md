@@ -51,3 +51,5 @@
 1. [BigInt 응답 직렬화](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%ED%95%B8%EB%93%A4%EB%9F%AC%5D-BigInt-%EC%9D%91%EB%8B%B5-%EC%A7%81%EB%A0%AC%ED%99%94)
 
 2. [allow](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4%5D-allow)
+
+3. [cstToObject](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4%5D-csvToObject)
