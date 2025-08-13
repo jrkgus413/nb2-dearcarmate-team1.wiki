@@ -25,7 +25,7 @@
 
 7. [Company 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Company)
 
-8. [Contract-Document 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-ContractDocument)
+8. [ContractDocument 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-ContractDocument)
 
 9. [RefreshToken 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-RefreshToken)
 
@@ -33,9 +33,9 @@
 
 11. [Alam 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-Alam)
 
-12. [User-Image 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-UserImage)
+12. [UserImage 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-UserImage)
 
-13. [Car-Image 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-CarImage)
+13. [CarImage 모델](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5BPrisma%5D-CarImage)
 
 
 ## 핸들러
