@@ -53,7 +53,7 @@ Content-Type: application/json; charset=UTF-8
 }
 ```
 
-### **Responses**
+### Responses
 201 Created
 ```json
 {
@@ -85,10 +85,10 @@ Content-Type: application/json; charset=UTF-8
 
 ## 2) `GET /` - 고객 목록 조회
 
-### **Request header**
+### Request header
 - Authorization: Bearer `token`
 
-  - **Parameters**
+  - Parameters
     - `page` : number (현재 페이지 번호)
     - `pageSize` : number (페이지당 아이템 수)
     - `searchBy` : name | email (검색 기준)
@@ -158,9 +158,9 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 
 ## 3) `PATCH /customers/{customerId}` - 고객 수정
 
-### **Request header**
+### Request header
 - Authorization: Bearer `token`
-  - **Parameters**
+  - Parameters
     - `customerId` : number (고객 ID)
 
 ### Request body
@@ -232,9 +232,9 @@ Content-Type: application/json; charset=UTF-8
 
 ## 4) `DELETE /customers/{customerId}` - 고객 삭제
 
-### **Request header**
+### Request header
 - Authorization: Bearer `token`
-  - **Parameters**
+  - Parameters
     - `customerId` : number (고객 ID)
 
 #### 요청 예제
@@ -274,9 +274,9 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 
 ## 5) `GET /customers/{customerId}` - 고객 상세 정보 조회
 
-### **Request header**
+### Request header
 - Authorization: Bearer `token`
-  - **Parameters**
+  - Parameters
     - `customerId` : number (고객 ID)
 
 #### 요청 예제
