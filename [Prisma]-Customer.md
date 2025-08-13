@@ -272,7 +272,7 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 }
 ```
 
-## `GET /customers/{customerId}` - 고객 상세 정보 조회
+## 5) `GET /customers/{customerId}` - 고객 상세 정보 조회
 
 ### **Request header**
 - Authorization: Bearer `token`
