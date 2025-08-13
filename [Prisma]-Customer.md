@@ -108,7 +108,7 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 
 ### **Responses**
 200 OK
-```
+```json
 {
 	"currentPage": 1,
 	"totalPages": 5,
@@ -156,7 +156,7 @@ Cookie: accessToken={{$dotenv ACCESS_TOKEN}}
 
 ## 3) `PATCH /customers/{customerId}` - 고객 수정
 
-**Request header**
+### **Request header**
 - Authorization: Bearer `token`
   - **Parameters**
     - `customerId` : number (고객 ID)
