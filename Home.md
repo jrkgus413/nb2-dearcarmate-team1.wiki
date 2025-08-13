@@ -52,4 +52,4 @@
 
 2. [allow](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4%5D-allow)
 
-3. [cstToObject](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4%5D-csvToObject)
+3. [csvToObject](https://github.com/jrkgus413/nb2-dearcarmate-team1/wiki/%5B%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4%5D-csvToObject)
